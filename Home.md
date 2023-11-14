@@ -38,3 +38,34 @@
 1. Спершу пиши дизайн для малих екранів, потім пиши для більших
 2. Використовуй методологію CSS [BEM](https://getbem.com/introduction/)
 3. Для кожного класу CSS порядок правил такий: розмір, позиція на сторінці, поведінка, форматування (кольори, розміри шрифтів, інше)
+Наприклад:
+```css
+.element {
+
+/*Розмір*/
+height: 20px;
+width: 100px;
+
+/*Позиція*/
+position: absolute;
+margin: 0;
+
+/*Відображення*/
+display: flex;
+visibility: visible;
+
+/*Поведінка*/
+user-select: none;
+
+/*Позиціонування вмісту*/
+padding: 0;
+align-items: center;
+
+/*Форматування: від більш головного до менш головного*/
+color: var(--text-color);
+background: var(--background-color);
+border: 1px solid var(--text-color);
+border-radius: 1000px;
+
+}
+```
